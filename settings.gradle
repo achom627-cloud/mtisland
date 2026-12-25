@@ -1,0 +1,3 @@
+rootProject.name = 'Material Capsule'
+
+include 'app'

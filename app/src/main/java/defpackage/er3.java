@@ -1,0 +1,174 @@
+package defpackage;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-932226b1cf66357f5cf99843cf3fb412fc7debc11d27a05b635bcd8a7b927744 */
+/* JADX INFO: loaded from: classes.dex */
+public final class er3 {
+    public static final er3 A0;
+    public static final er3 B0;
+    public static final er3 C0;
+    public static final er3 D0;
+    public static final er3 E0;
+    public static final er3 F0;
+    public static final er3 G0;
+    public static final er3 H0;
+    public static final er3 I0;
+    public static final er3 J0;
+    public static final er3 K0;
+    public static final er3 L0;
+    public static final er3 M0;
+    public static final er3 N0;
+    public static final er3 O0;
+    public static final er3 P0;
+    public static final er3 Q0;
+    public static final er3 R0;
+    public static final /* synthetic */ er3[] S0;
+    public static final /* synthetic */ ft2 T0;
+    public static final er3 U;
+    public static final er3 V;
+    public static final er3 W;
+    public static final er3 X;
+    public static final er3 Y;
+    public static final er3 Z;
+    public static final er3 a0;
+    public static final er3 b0;
+    public static final er3 c0;
+    public static final er3 d0;
+    public static final er3 e0;
+    public static final er3 f0;
+    public static final er3 g0;
+    public static final er3 h0;
+    public static final er3 i0;
+    public static final er3 j0;
+    public static final er3 k0;
+    public static final er3 l0;
+    public static final er3 m0;
+    public static final er3 n0;
+    public static final er3 o0;
+    public static final er3 p0;
+    public static final er3 q0;
+    public static final er3 r0;
+    public static final er3 s0;
+    public static final er3 t0;
+    public static final er3 u0;
+    public static final er3 v0;
+    public static final er3 w0;
+    public static final er3 x0;
+    public static final er3 y0;
+    public static final er3 z0;
+
+    static {
+        er3 er3Var = new er3("NONE", 0);
+        U = er3Var;
+        er3 er3Var2 = new er3("SYSTEM", 1);
+        V = er3Var2;
+        er3 er3Var3 = new er3("CIRCLE", 2);
+        W = er3Var3;
+        er3 er3Var4 = new er3("STAR", 3);
+        X = er3Var4;
+        er3 er3Var5 = new er3("ROUNDED_CORNER", 4);
+        Y = er3Var5;
+        er3 er3Var6 = new er3("SQUARE", 5);
+        Z = er3Var6;
+        er3 er3Var7 = new er3("HEXAGON", 6);
+        a0 = er3Var7;
+        er3 er3Var8 = new er3("FOUR_CORNER_SHAPE", 7);
+        b0 = er3Var8;
+        er3 er3Var9 = new er3("RHOMBUS", 8);
+        c0 = er3Var9;
+        er3 er3Var10 = new er3("TRIANGLE", 9);
+        d0 = er3Var10;
+        er3 er3Var11 = new er3("TTRIANGLE_2", 10);
+        e0 = er3Var11;
+        er3 er3Var12 = new er3("RECTANGLE", 11);
+        f0 = er3Var12;
+        er3 er3Var13 = new er3("ARROW", 12);
+        g0 = er3Var13;
+        er3 er3Var14 = new er3("SUNNY", 13);
+        h0 = er3Var14;
+        er3 er3Var15 = new er3("VERY_SUNNY", 14);
+        i0 = er3Var15;
+        er3 er3Var16 = new er3("DIAMOND", 15);
+        j0 = er3Var16;
+        er3 er3Var17 = new er3("PENTAGON", 16);
+        k0 = er3Var17;
+        er3 er3Var18 = new er3("SEMI_CICRLE", 17);
+        l0 = er3Var18;
+        er3 er3Var19 = new er3("ARCH", 18);
+        m0 = er3Var19;
+        er3 er3Var20 = new er3("GHOST_ISH", 19);
+        n0 = er3Var20;
+        er3 er3Var21 = new er3("PILL", 20);
+        o0 = er3Var21;
+        er3 er3Var22 = new er3("BURST", 21);
+        p0 = er3Var22;
+        er3 er3Var23 = new er3("SOFT_BURST", 22);
+        q0 = er3Var23;
+        er3 er3Var24 = new er3("CLOVER8", 23);
+        r0 = er3Var24;
+        er3 er3Var25 = new er3("CLOVER4", 24);
+        s0 = er3Var25;
+        er3 er3Var26 = new er3("FLOWER", 25);
+        t0 = er3Var26;
+        er3 er3Var27 = new er3("CLAMSHELL", 26);
+        u0 = er3Var27;
+        er3 er3Var28 = new er3("COOKIE", 27);
+        v0 = er3Var28;
+        er3 er3Var29 = new er3("FAN", 28);
+        w0 = er3Var29;
+        er3 er3Var30 = new er3("PIXEL_CIRCLE", 29);
+        x0 = er3Var30;
+        er3 er3Var31 = new er3("BUN", 30);
+        y0 = er3Var31;
+        er3 er3Var32 = new er3("HEART", 31);
+        z0 = er3Var32;
+        er3 er3Var33 = new er3("HEART_SOFT", 32);
+        A0 = er3Var33;
+        er3 er3Var34 = new er3("CLOUD", 33);
+        B0 = er3Var34;
+        er3 er3Var35 = new er3("LEAF", 34);
+        C0 = er3Var35;
+        er3 er3Var36 = new er3("TEARDROP", 35);
+        D0 = er3Var36;
+        er3 er3Var37 = new er3("TICKET", 36);
+        E0 = er3Var37;
+        er3 er3Var38 = new er3("BOOKMARK", 37);
+        F0 = er3Var38;
+        er3 er3Var39 = new er3("SQUIRCLE", 38);
+        G0 = er3Var39;
+        er3 er3Var40 = new er3("TEARDROP_TOP_LEFT", 39);
+        H0 = er3Var40;
+        er3 er3Var41 = new er3("TEARDROP_BOTTOM_RIGHT", 40);
+        I0 = er3Var41;
+        er3 er3Var42 = new er3("TEARDROP_BOTTOM_LEFT", 41);
+        J0 = er3Var42;
+        er3 er3Var43 = new er3("ROUND_RIGHT", 42);
+        K0 = er3Var43;
+        er3 er3Var44 = new er3("ROUND_BOTTOM", 43);
+        L0 = er3Var44;
+        er3 er3Var45 = new er3("ROUND_LEFT", 44);
+        M0 = er3Var45;
+        er3 er3Var46 = new er3("LEAF_MIRRORED", 45);
+        N0 = er3Var46;
+        er3 er3Var47 = new er3("PILL_MIRRORED", 46);
+        O0 = er3Var47;
+        er3 er3Var48 = new er3("GHOST_RIGHT", 47);
+        P0 = er3Var48;
+        er3 er3Var49 = new er3("GHOST_BOTTOM", 48);
+        Q0 = er3Var49;
+        er3 er3Var50 = new er3("GHOST_LEFT", 49);
+        R0 = er3Var50;
+        er3[] er3VarArr = {er3Var, er3Var2, er3Var3, er3Var4, er3Var5, er3Var6, er3Var7, er3Var8, er3Var9, er3Var10, er3Var11, er3Var12, er3Var13, er3Var14, er3Var15, er3Var16, er3Var17, er3Var18, er3Var19, er3Var20, er3Var21, er3Var22, er3Var23, er3Var24, er3Var25, er3Var26, er3Var27, er3Var28, er3Var29, er3Var30, er3Var31, er3Var32, er3Var33, er3Var34, er3Var35, er3Var36, er3Var37, er3Var38, er3Var39, er3Var40, er3Var41, er3Var42, er3Var43, er3Var44, er3Var45, er3Var46, er3Var47, er3Var48, er3Var49, er3Var50};
+        S0 = er3VarArr;
+        T0 = new ft2(er3VarArr);
+    }
+
+    public static er3 valueOf(String str) {
+        return (er3) Enum.valueOf(er3.class, str);
+    }
+
+    public static er3[] values() {
+        return (er3[]) S0.clone();
+    }
+}

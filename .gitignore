@@ -1,0 +1,25 @@
+# Original APK binaries
+*.apk
+*.apks
+*.aab
+
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+local.properties
+.navigation/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log

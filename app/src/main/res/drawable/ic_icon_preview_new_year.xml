@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#000000"
+        android:pathData="M16.157,6.468H7.842C7.35,6.468 6.951,6.867 6.951,7.36V12.117C6.951,12.609 7.35,13.009 7.842,13.009H16.157C16.65,13.009 17.049,12.609 17.049,12.117V7.36C17.049,6.867 16.65,6.468 16.157,6.468Z"
+        android:fillAlpha="0.73"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M17.049,6.764H6.951V7.507H17.049V6.764Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M17.195,4.386H6.801C6.391,4.386 6.059,4.719 6.059,5.129V6.318C6.059,6.729 6.391,7.062 6.801,7.062H17.195C17.605,7.062 17.938,6.729 17.938,6.318V5.129C17.938,4.719 17.605,4.386 17.195,4.386Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12.889,4.386H11.107V13.008H12.889V4.386Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M11.999,4.239C9.92,1.266 7.247,2.009 8.584,3.644C9.326,4.536 10.96,4.536 11.999,4.239Z"
+        android:fillAlpha="0.77"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12,4.239C14.079,1.266 16.752,2.009 15.415,3.644C14.673,4.536 13.039,4.536 12,4.239Z"
+        android:fillAlpha="0.77"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12.295,3.346H11.701C11.373,3.346 11.107,3.612 11.107,3.94V4.386C11.107,4.715 11.373,4.981 11.701,4.981H12.295C12.623,4.981 12.889,4.715 12.889,4.386V3.94C12.889,3.612 12.623,3.346 12.295,3.346Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M5.697,15.502H18.307C20.157,15.502 21.658,17.002 21.658,18.852C21.658,20.703 20.157,22.203 18.307,22.203H5.697C3.847,22.203 2.347,20.703 2.347,18.852C2.347,17.002 3.847,15.502 5.697,15.502Z"
+        android:strokeColor="@drawable/_ic_icon_preview_new_year__0_res_0x7f070011"
+        android:strokeWidth="1.7634"
+        android:fillAlpha="0.45"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M5.697,14.62L18.307,14.62A4.232,4.232 0,0 1,22.539 18.852L22.539,18.852A4.232,4.232 0,0 1,18.307 23.085L5.697,23.085A4.232,4.232 0,0 1,1.465 18.852L1.465,18.852A4.232,4.232 0,0 1,5.697 14.62z"
+        android:fillAlpha="0.45"/>
+</vector>

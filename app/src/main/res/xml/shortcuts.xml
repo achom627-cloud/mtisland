@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/ic_shortcut_notes"
+        android:enabled="true"
+        android:shortcutId="capsule_notes"
+        android:shortcutShortLabel="@string/notes_tab_title"
+        android:shortcutLongLabel="@string/gesture_action_capsule_notes">
+        <intent
+            android:targetPackage="com.pryshedko.mtisland"
+            android:action="com.pryshedko.mtisland.action.OPEN_NOTES"
+            android:targetClass="com.pryshedko.mtisland.AppActivity"/>
+    </shortcut>
+</shortcuts>
